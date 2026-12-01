@@ -11,7 +11,8 @@ it, what they waited for, and what the little rising switch meant. The
 tone stays flat and curatorial throughout — no jokes, no winks, just a
 dry label for a humble artifact. Before writing, the script checks the
 sentence against the contest gate (UTF-8, 1–280 characters, exactly one
-plain declarative sentence) and writes the file atomically.
+plain declarative sentence) and writes the file atomically. The entry
+itself is a single sentence of 236 characters, well inside the gate.
 
 ## Run it
 

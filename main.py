@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Placard from 3026: one museum wall card for a 2026 rice cooker.
+"""Placard from 3026: one museum wall card for a 2026 rice cooker,
+written as a label for future archaeologists.
 
 Writes a single deadpan sentence to /output/entry.txt, explaining the
 object to archaeologists of the year 3026 as if it were already an
